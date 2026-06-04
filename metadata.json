@@ -1,0 +1,6 @@
+{
+  "name": "Jamia Naqshbandia Barvia Rizvia",
+  "description": "An Islamic Madrasa Management System for Jamia Naqshbandia Barvia Rizvia (Urdu & English support, Student & Admin Dashboards, Room database, Attendance, Lesson Reports, and Finance with custom summaries).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
